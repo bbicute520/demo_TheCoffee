@@ -1,0 +1,5 @@
+{
+  "name": "Coffee",
+  "description": "A simple, frontend-only web application to manage a coffee shop. It includes role-based views for customers, cashiers, baristas, and managers, with data persisted in LocalStorage.",
+  "requestFramePermissions": []
+}
